@@ -1,1 +1,11 @@
-To build an image, start reading here: https://wiki.openpli.org/Information_for_Developers
+Wrynose branch has been modev to OpenPLi repo.
+https://github.com/OpenPLi/openpli-oe-core/commits/wrynose/
+
+Change ~/openpli-oe-core/.git/config file, line 7 from:
+
+url = https://github.com/Hains/openpli-oe-core.git
+
+to
+
+url = https://github.com/OpenPLi/openpli-oe-core.git
+
