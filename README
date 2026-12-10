@@ -1,7 +1,7 @@
 Wrynose branch has been modev to OpenPLi repo.
 https://github.com/OpenPLi/openpli-oe-core/commits/wrynose/
 
-Change ~/openpli-oe-core/.git/config file, line 7 from:
+Please change ~/openpli-oe-core/.git/config file, line 7 from:
 
 url = https://github.com/Hains/openpli-oe-core.git
 
@@ -9,3 +9,4 @@ to
 
 url = https://github.com/OpenPLi/openpli-oe-core.git
 
+The Blacksail branch will be the default branch soon.
