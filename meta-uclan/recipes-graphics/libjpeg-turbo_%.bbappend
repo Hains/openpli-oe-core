@@ -4,6 +4,7 @@ PACKAGE_ARCH = "${MACHINE_ARCH}"
 
 CFLAGS:append:class-target = " -lm"
 
+LEAD_SONAME:ustym4ks2ottx = "libjpeg.so.62"
 SRC_URI:append:ustym4ks2ottx = " \
 	file://libjpeg.so.8.2.2 \
 "
