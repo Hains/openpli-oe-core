@@ -76,10 +76,7 @@ BBLAYERS ?= \
 	$(CURDIR)/meta-uclan \
 	$(CURDIR)/meta-abcom \
 	$(CURDIR)/meta-qt5 \
-	$(CURDIR)/meta-clang \
-	$(CURDIR)/meta-java \
-	$(CURDIR)/meta-kodi \
-	$(CURDIR)/meta-webkit
+	$(CURDIR)/meta-clang
 
 CONFFILES = \
 	$(TOPDIR)/env.source \
