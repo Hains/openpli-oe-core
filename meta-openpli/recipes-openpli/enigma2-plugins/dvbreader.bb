@@ -1,7 +1,7 @@
 SUMMARY = "DVB section reader for AutoBouquetsMaker and SatScanLcn"
 DESCRIPTION = "Python module that reads NIT, SDT, BAT and fastscan tables from the demux."
 MAINTAINER = "oe-alliance team"
-LICENSE = "Proprietary"
+LICENSE = "LicenseRef-Proprietary"
 LIC_FILES_CHKSUM = "file://AutoBouquetsMaker/src/LICENSE;md5=0016b062a4165b52a1e49b925027de00"
 
 inherit gittag python3-dir
