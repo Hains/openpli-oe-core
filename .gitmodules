@@ -19,7 +19,7 @@
 [submodule "meta-kodi"]
 	path = meta-kodi
 	url = https://github.com/koenkooi/meta-kodi.git
-	branch = wrynose
+	branch = blacksail
 [submodule "meta-webkit"]
 	path = meta-webkit
 	url = https://github.com/Igalia/meta-webkit.git
