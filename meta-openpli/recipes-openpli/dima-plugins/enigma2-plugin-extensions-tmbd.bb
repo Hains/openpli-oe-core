@@ -9,6 +9,7 @@ require dima-plugins.inc
 SRC_URI:append = " file://drop-python3-six.patch"
 
 RDEPENDS:${PN} = " \
+	python3-requests \
 	python3-twisted-web \
 	python3-xml \
 	python3-shell \
@@ -19,3 +20,7 @@ RDEPENDS:${PN} = " \
 	"
 
 SRC_URI:append = " file://drop-python3-six.patch"
+
+RRECOMMENDS:${PN} = " \
+	python3-pillow \
+	"
