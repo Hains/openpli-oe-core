@@ -19,8 +19,6 @@ RDEPENDS:${PN} = " \
 	python3-lxml \
 	"
 
-SRC_URI:append = " file://drop-python3-six.patch"
-
 RRECOMMENDS:${PN} = " \
 	python3-pillow \
 	"
